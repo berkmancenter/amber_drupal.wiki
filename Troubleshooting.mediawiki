@@ -1,0 +1,7 @@
+==Frequently Asked Questions==
+===="I just installed Amber, but it is only capturing links in new posts.”====	
+In order to add links from old posts to the queue of links to check and capture, you must prompt Amber to scan all pre-existing content on your site. 
+
+You can do this in the "Basic" tab of the "Reports" panel, by selecting "Scan All Nodes For Links to Cache." This will scan all content published to date for any outgoing links to add to the queue.
+
+==Troubleshooting==
