@@ -1,13 +1,12 @@
-
 == Installing Amber ==
 
 The most recent releases of Amber will be accessible through this page: https://github.com/berkmancenter/robustness_drupal/releases
 
-To install Amber, download the source code (either as a .zip file or a tar.gz file) of the most recent release. Unzip (or otherwise decompress) the file and rename the root directory (the name of the foler) to "cayl". Re-compress the file. The source code should now be "cayl.zip".
+To install Amber, download the source code (either as a .zip file or a tar.gz file) of the most recent release. Unzip (or otherwise decompress) the file and rename the root directory (the name of the foler) to "amber". Re-compress the file. The source code should now be "amber.zip".
 
-In the Drupal CMS, navigate to the "Modules" tab in the Adminstrator dashboard and select "Install a new module." Then, under the option "Upload a module or theme archive to install," navigate to and select the "cayl.zip" file that you renamed and re-archived. Click "Install."
+In the Drupal CMS, navigate to the "Modules" tab in the Adminstrator dashboard and select "Install a new module." Then, under the option "Upload a module or theme archive to install," navigate to and select the "amber.zip" file that you renamed and re-archived. Click "Install."
 
-Then, navigate back to the "Modules" tab, scroll down to "CAYL," and select the checkbox next to the module name to make sure that CAYL is enabled. The configuration and reports panels should now be accessible for Amber, and the module will be running in the background.
+Then, navigate back to the "Modules" tab, scroll down to "Amber," and select the checkbox next to the module name to make sure that Amber is enabled. The configuration and reports panels should now be accessible for Amber, and the module will be running in the background.
 
 == Setting up the Amber filter ==
 
@@ -23,7 +22,7 @@ To disable Amber's functionality temporarily, you can visit the Configuration pa
 
 To disable Amber's functionality fully, you can visit the Modules panel for Amber and disable "Cache as You Link." This will delete all of the associated files with Amber (including all previously captured sites) in addition to preventing Amber from checking and capturing new links.
 
-Complete uninstallation of Amber requires manual deletion of files associated with Amber. You can FTP or SSH into your site's server. Amber's files are stored at two locations: the filepath /var/www/sites/default/files may contain a directory titled "cayl" which should be deleted. Furthermore, the directory "cayl" in /var/www/sites/all/modules must also be deleted in order for Amber to be completely uninstalled from the server. 
+Complete uninstallation of Amber requires manual deletion of files associated with Amber. You can FTP or SSH into your site's server. Amber's files are stored at two locations: the filepath /var/www/sites/default/files may contain a directory titled "Amber" which should be deleted. Furthermore, the directory "Amber" in /var/www/sites/all/modules must also be deleted in order for Amber to be completely uninstalled from the server. 
 
 == First Use ==
 
