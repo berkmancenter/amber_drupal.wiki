@@ -20,7 +20,7 @@ In order for Amber to effectively test and capture links, the Drupal cron proces
 
 To disable Amber's functionality temporarily, you can visit the Configuration panel for Amber and deselect the option "Enable Amber." This will prevent Amber from checking and capturing any new links, but will not delete any of the associated files with Amber. 
 
-To disable Amber's functionality fully, you can visit the Modules panel for Amber and disable "Cache as You Link." This will delete all of the associated files with Amber (including all previously captured sites) in addition to preventing Amber from checking and capturing new links.
+To disable Amber's functionality fully, you can visit the Modules panel for Amber and disable "Amber." This will delete all of the associated files with Amber (including all previously captured sites) in addition to preventing Amber from checking and capturing new links.
 
 Complete uninstallation of Amber requires manual deletion of files associated with Amber. You can FTP or SSH into your site's server. Amber's files are stored at two locations: the filepath /var/www/sites/default/files may contain a directory titled "Amber" which should be deleted. Furthermore, the directory "Amber" in /var/www/sites/all/modules must also be deleted in order for Amber to be completely uninstalled from the server. 
 
