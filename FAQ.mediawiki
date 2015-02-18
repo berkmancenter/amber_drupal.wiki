@@ -3,7 +3,7 @@ In order to add links from old posts to the queue of links to check and capture,
 
 You can do this in the "Basic" tab of the "Reports" panel, by selecting "Scan All Nodes For Links to Cache." This will scan all content published to date for any outgoing links to add to the queue.
 
-===="I just installed Amber, but there are no preserved links in my Amber Dashboard. How can I preserve links from my old posts?"---
+===="I just installed Amber, but there are no preserved links in my Amber Dashboard. How can I preserve links from my old posts?====
 Amber will not automatically preserve any previously-published links upon install. If you'd like to retroactively preserve such old links, you can do so by going to Reports > Amber Dashboard > "Scan content for links" and then "Preserve all new links". Your Amber Dashboard will eventually populate as Amber runs in the background.
 
 Keep in mind that if your website has a lot of content, this list can be larger than the amount of storage you've dedicated via the Configuration panel. If storage is a priority, you might want to be selective and comb through the Amber Dashboard to delete links that might be already rotted away to save space. You may also want to increase your default storage preferences (Configuration > Amber Settings > Amber Storage) regarding "Maximum file size" and "Maximum disk usage."
