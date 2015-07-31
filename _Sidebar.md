@@ -13,6 +13,8 @@
 [Dashboard] (https://github.com/berkmancenter/amber_drupal/wiki/Dashboard)
 
 # Troubleshooting
+[Report feedback and bugs] (https://github.com/berkmancenter/amber_drupal/wiki/Report-feedback-and-bugs)
+
 [Known Issues] (https://github.com/berkmancenter/amber_drupal/wiki/Known-Issues)
 
 [Frequently Asked Questions] (https://github.com/berkmancenter/amber_drupal/wiki/FAQ)
