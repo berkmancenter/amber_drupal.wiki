@@ -8,6 +8,15 @@ In the Drupal CMS, navigate to the "Modules" tab in the Administrator dashboard 
 
 Then, navigate back to the "Modules" tab, scroll down to "Amber," and select the checkbox next to the module name to make sure that Amber is enabled. The configuration and reports panels should now be accessible for Amber, and the module will be running in the background.
 
+=== Already have Amber installed? ===
+To upgrade to the most recent release, you must uninstall any previous version of Amber. This is the same process for any custom Drupal module:
+
+# '''Disable Amber''' by unchecking the “Enabled” checkbox.
+# '''Uninstall Amber''' by unchecking the “Uninstall” checkbox on the Modules > Uninstall tab.
+# '''Delete remaining Amber files''' on your Drupal instance via FTP or SSH. This step involves removing files from the module directory and deleting the Amber capture directory entirely. The path where Amber captures are stored on disk, relative to the Drupal root, is visible in Amber Configuration > Storage Settings. All other Amber module files are stored in /sites/all/modules/Amber.
+
+Detailed directions to do this can be found on the official Drupal module uninstall guide: https://www.drupal.org/node/250783.
+
 == Setting up the Amber filter ==
 
 In order to have Amber automatically rewrite links as published on your site, the Amber Filter must be enabled. From the Admin panel, navigate to “Text formats” under “Content Authoring.” Click  'configure' for each filter, and check "Amber Filter" under the "Enabled Filters" list. Save configuration for each filter before continuing.
