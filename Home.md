@@ -20,4 +20,4 @@ Welcome to the user documentation wiki for the Amber Drupal module! Use the navi
 
 1. See if we cover it yet on our [Frequently Asked Questions] (https://github.com/berkmancenter/amber_drupal/wiki/FAQ) page. Our beta test is a work in progress, and we'll be updating that page regularly as inquiries come in.
 
-1. Still stuck? Send an email to the Amber team at [amber@cyber.law.harvard.edu] (mailto:amber@cyber.law.harvard.edu) and we'll have our developers or project management team work you through it.
+1. Still stuck? [Report feedback and bugs] (https://github.com/berkmancenter/amber_drupal/wiki/Report-feedback-and-bugs) and we'll get to the bottom of it.
