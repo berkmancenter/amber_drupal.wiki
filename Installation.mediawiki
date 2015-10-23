@@ -17,21 +17,21 @@ In order to have Amber automatically rewrite links as published on your site, th
 
 == Setting up the cron process ==
 
-In order for Amber to effectively test and capture links, the Drupal cron process must be set up to automatically run Amber at least once a day. The cron process can be set through the Configuration panel under the "System" header. To configure for Amber, set the "Run cron every" option to some value less than "1 day." We recommend "3 hours." This setting will result in a process that, every three hours, will 1) fetch a list all sites that need to be re-checked 2) combine this list with the existing queue of links to store and 3) visit each link, record its status, and if available, capture and store the site content.  [Drupal’s community documentation provides another walk-through of setting up the cron utility: https://www.drupal.org/cron]
+In order for Amber to effectively test and snapshot links, the Drupal cron process must be set up to automatically run Amber at least once a day. The cron process can be set through the Configuration panel under the "System" header. To configure for Amber, set the "Run cron every" option to some value less than "1 day." We recommend "3 hours." This setting will result in a process that, every three hours, will 1) fetch a list all sites that need to be re-checked 2) combine this list with the existing queue of links to store and 3) visit each link, record its status, and if available, snapshot and store the site content.  [Drupal’s community documentation provides another walk-through of setting up the cron utility: https://www.drupal.org/cron]
 
 == Uninstalling Amber ==
 
-To disable Amber's functionality temporarily, you can visit the Configuration panel for Amber and deselect the option "Enable Amber." This will prevent Amber from checking and capturing any new links, but will not delete any of the associated files with Amber. 
+To disable Amber's functionality temporarily, you can visit the Configuration panel for Amber and deselect the option "Enable Amber." This will prevent Amber from checking and snapshotting any new links, but will not delete any of the associated files with Amber. 
 
-To disable Amber's functionality fully, you can visit the Modules panel for Amber and disable "Amber." This will delete all of the associated files with Amber (including all previously captured sites) in addition to preventing Amber from checking and capturing new links.
+To disable Amber's functionality fully, you can visit the Modules panel for Amber and disable "Amber." This will delete all of the associated files with Amber (including all previously snapshotted sites) in addition to preventing Amber from checking and snapshotting new links.
 
 Complete uninstallation of Amber requires manual deletion of files associated with Amber. You can FTP or SSH into your site's server. Amber's files are stored at two locations: the filepath /var/www/sites/default/files may contain a directory titled "Amber" which should be deleted. Furthermore, the directory "Amber" in /var/www/sites/all/modules must also be deleted in order for Amber to be completely uninstalled from the server. 
 
 == First Use ==
 
-After successfully installing Amber, ensure that the Drupal cron process has been successfully set up (see Installation instructions). The default settings are set so that 1) all newly posted outgoing links will be automatically added to the capture queue and 2) captures will only be displayed to your visitors if sites are recorded as down.
+After successfully installing Amber, ensure that the Drupal cron process has been successfully set up (see Installation instructions). The default settings are set so that 1) all newly posted outgoing links will be automatically added to the snapshot queue and 2) snapshots will only be displayed to your visitors if sites are recorded as down.
 
-No file- or site-specific behavior is preset. If you wish to alter any of these settings, see "Features and Options." If you wish to capture all previously linked sites, click "Scan all nodes for links to cache" under the "Summary" tap of the "Report" panel.
+No file- or site-specific behavior is preset. If you wish to alter any of these settings, see "Features and Options." If you wish to snapshot all previously linked sites, click "Scan all nodes for links to cache" under the "Summary" tap of the "Report" panel.
 
 ==== Preserving All Previously Published Links ====
 Amber will not automatically preserve any previously-published links upon install. If you'd like to retroactively preserve such old links, you can do so by going to Reports > Amber Dashboard > "Scan content for links" and then "Preserve all new links". Your Amber Dashboard will eventually populate as Amber runs in the background.
