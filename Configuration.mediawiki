@@ -1,4 +1,4 @@
-The Amber content authoring panel provides the site administrator a number of options that controls how Amber captures content and it presents captured content to website visitors.  These features are accessible in the Configuration panel (Configuration -> Amber).
+The Amber content authoring panel provides the site administrator a number of options that controls how Amber snapshots content and it presents snapshotted content to website visitors.  These features are accessible in the Configuration panel (Configuration -> Amber).
 
 ==Storage settings==
 
@@ -15,7 +15,7 @@ Alternatively, if you feel like your maximum file size may be too high and that 
 You can then re-store all linked content (with file sizes less than your new limit) by selecting "Scan all content for links to cache" and then "Cache all links now." 
 
 ====Maximum disk size====
-This limits the total amount of memory that can be used for captures of linked websites. If your content typically contains many outgoing links, you may wish to increase the maximum disk size. Alternatively, if you only have a limited amount of total space available (for both your own content and linked content) or if you don't typically link to many outgoing sites, you may want to decrease this number. You can monitor your space usage through Reports -> Amber and adjust the amount of space allocated accordingly.  
+This limits the total amount of memory that can be used for snapshots of linked websites. If your content typically contains many outgoing links, you may wish to increase the maximum disk size. Alternatively, if you only have a limited amount of total space available (for both your own content and linked content) or if you don't typically link to many outgoing sites, you may want to decrease this number. You can monitor your space usage through Reports -> Amber and adjust the amount of space allocated accordingly.  
 
 ====Storage location====
 A default filepath has been preset, but you may wish to store files at an alternate location. 
@@ -26,14 +26,14 @@ If storage location is changed, all files are copied from the old location to th
 These features are accessible in the Advanced section (Configuration -> Amber -> Drop down menu: Advanced).
 
 ====Cache update strategy====
-This option allows the user to determine whether or not captures of linked sites should be updated periodically. The default option is to update the captures periodically. 
+This option allows the user to determine whether or not snapshots of linked sites should be updated periodically. The default option is to update the snapshots periodically. 
 
-Which cache update strategy you select is entirely up to your goals for the Amber module. For example, a fact checking organization's content may rely on a reference to the original capture of the site, in which case "Do not update" should be selected.
+Which cache update strategy you select is entirely up to your goals for the Amber module. For example, a fact checking organization's content may rely on a reference to the original snapshot of the site, in which case "Do not update" should be selected.
 
-Updated captures will replace older captures, so disk space usage is not significantly impacted by which update strategy is selected.  Note that if a site is initially up and later is taken down, the capture of the site will not be deleted. 
+Updated snapshots will replace older snapshots, so disk space usage is not significantly impacted by which update strategy is selected.  Note that if a site is initially up and later is taken down, the snapshot of the site will not be deleted. 
 
 ====Excluded URL patterns====
-Amber allows you to exclude particular websites or directories if needed, preventing Amber from preserving captures of these URLs. You may wish to exclude URLs that are reliably available (and therefore disk space used storing a capture of such sites would be wasted). You may also wish to exclude URLs that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
+Amber allows you to exclude particular websites or directories if needed, preventing Amber from preserving snapshots of these URLs. You may wish to exclude URLs that are reliably available (and therefore disk space used storing a snapshot of such sites would be wasted). You may also wish to exclude URLs that could pose security issues to site visitors, though excluding will only prevent Amber from storing caches, not from users accessing the site.  
 
 The easiest way to exclude URLs is by typing in the domain names of sites of which you do not wish to preserve. For example, typing <code>www.example.com</code> will exclude links to <code>www.example.com</code> and <code>example.com</code>, in addition to any subdomain (e.g. <code>www.test.example.com</code>) or subdirectory of that domain (e.g <code>www.example.com/test</code>).
 
@@ -42,31 +42,31 @@ Amber supports regular expressions. For example, you may choose to exclude the s
 ====Excluded file formats====
 Amber also provides the option to excluded certain file types. You may do this by listing the particular mime-types < http://www.sitepoint.com/web-foundations/mime-types-complete-list/> you would like to exclude.
 
-For example, to prevent Amber from storing links to PDF downloads, type "pdf" in excluded file type input field. You can use this feature to prevent Amber from capturing various file types, ranging from PDFs to executable files, that may result in large files or that can endanger the safety of your visitors.   
+For example, to prevent Amber from storing links to PDF downloads, type "pdf" in excluded file type input field. You can use this feature to prevent Amber from snapshotting various file types, ranging from PDFs to executable files, that may result in large files or that can endanger the safety of your visitors.   
 
 ==Amber Delivery==
 
 ;Unavailable site behavior
-:Amber provides three options to determine how visitors to your site are presented with captures of unavailable links. The default option is "Hover," which results in a hovering box that appears as soon as the site visitor mouses over the unavailable link. 
+:Amber provides three options to determine how visitors to your site are presented with snapshots of unavailable links. The default option is "Hover," which results in a hovering box that appears as soon as the site visitor mouses over the unavailable link. 
 
 ;None
-:No interaction will be displayed to your visitors, and they will not be presented with a capture of a link even if one exists. As far as a visitor to your site knows, it will look like Amber isn’t even installed.
+:No interaction will be displayed to your visitors, and they will not be presented with a snapshot of a link even if one exists. As far as a visitor to your site knows, it will look like Amber isn’t even installed.
 
 ;Hover [Default]
 :A small hover box will be displayed when your visitors mouse over an unavailable link. This is the default setting for unavailable sites. 
 
 ;Link to Popup
-:A mid-sized popup window will be displayed when your visitors click on an unavailable link. This popup will provide your visitors the option to view a preserved capture.
+:A mid-sized popup window will be displayed when your visitors click on an unavailable link. This popup will provide your visitors the option to view a preserved snapshot.
 
 :This is the most aggressive option. If displayed, visitors must interact with this window in order to proceed to the site. Popups are typically intended to grab the user's full attention and to acknowledge the content present in them, in particular when critical confirmation from the user is required.
 
 ;Link to cache
-:When a visitor clicks a link to an unavailable site, they will be sent directly to the captured version. Selecting this option does not give the user a choice of whether or not to see the live site or the capture.
+:When a visitor clicks a link to an unavailable site, they will be sent directly to the snapshotted version. Selecting this option does not give the user a choice of whether or not to see the live site or the snapshot.
 
 ===Hover Delay===
 If you select "Hover" as your site behavior, you can specify the delay (in seconds) before the hover appears. This will result in a time delay between when a site visitor places their mouse over the link and when the hover box appears.
 
-We recommend a very short hover delay, for example 0 seconds, if you would like unavailable pages to be readily available to your visitors. If you would like to make captures slightly more difficult for your visitors to discover, we recommend a longer hover delay, for example 3 seconds.
+We recommend a very short hover delay, for example 0 seconds, if you would like unavailable pages to be readily available to your visitors. If you would like to make snapshots slightly more difficult for your visitors to discover, we recommend a longer hover delay, for example 3 seconds.
 
 ===Available site behavior===
 By default, Amber will automatically deliver your website visitors to the original linked site if that site is available. Of the three options for behavior, this interferes the least with normal user functionality. We strongly recommend using this option for the majority of cases.
@@ -76,7 +76,7 @@ However, if your site often serves links with unstable content (for example, if 
 All options for available site behavior:
 
 ;None [Default]
-:No interaction will be displayed to your visitors, and they will not be presented with a capture even if one exists. As far as a visitor to your site knows, it will look like Amber isn’t even installed.
+:No interaction will be displayed to your visitors, and they will not be presented with a snapshot even if one exists. As far as a visitor to your site knows, it will look like Amber isn’t even installed.
 
 ;Hover
 :A small hover box will be displayed when your visitors mouse over any available link. If you select this option, keep in mind that nearly all outgoing links on your website will trigger a hover notification.
@@ -93,9 +93,9 @@ Amber also allows a site administrator to customize visitor behavior depending o
 
 This functionality may be useful if many visitors to your website originate in countries with censored Internet. For example, if the site administrator is aware that certain linked content is often blocked in France but not in the United States, a proxy for France can be used to check site behavior in France.
 
-If country-specific behavior is enabled, you have the option to also customize how notifications of site availability and unavailability appear to your visitors. This may be particularly useful if you expect visitors from particular countries who may want different levels of feedback about which sites are up or down. For example, if the site administrator is aware that certain linked content is often blocked in France, notification behavior for both available and unavailable sites can be set to link directly to the capture.
+If country-specific behavior is enabled, you have the option to also customize how notifications of site availability and unavailability appear to your visitors. This may be particularly useful if you expect visitors from particular countries who may want different levels of feedback about which sites are up or down. For example, if the site administrator is aware that certain linked content is often blocked in France, notification behavior for both available and unavailable sites can be set to link directly to the snapshot.
 
-Amber will not necessarily capture all of the site blockages within the country, as this differs depending on Internet service providers and other causes. 
+Amber will not necessarily snapshot all of the site blockages within the country, as this differs depending on Internet service providers and other causes. 
 
 ==Suggested Configuration Options==
 ====Recommended default====
@@ -105,4 +105,4 @@ Site administrators interested in using Amber just to maintain content are recom
 In the event that the site frequently links out to websites whose content’s availability is generally unpredictable and in flux—to the extent of damaging the user experience—then the site administrator may want to enable a more aggressive notification process. Changing the “Available” and “Unavailable” link notification options from “None” and “Popup” to “Hover” and “Hover” respectively would provide the visitor more immediate information on site status. 
 
 ====Saving content as-is====
-Should the site administrator wish to serve linked sites as they appeared at the time of the initially linking, then the option “Do not update the capture” should be selected. The option is accessible in the configuration panel. Moreover, the option for presenting “Available” site content should be either “Popup” or “Hover,” but not “None,” as visitors must have some way to access the original site capture.
+Should the site administrator wish to serve linked sites as they appeared at the time of the initially linking, then the option “Do not update the snapshot” should be selected. The option is accessible in the configuration panel. Moreover, the option for presenting “Available” site content should be either “Popup” or “Hover,” but not “None,” as visitors must have some way to access the original site snapshot.
