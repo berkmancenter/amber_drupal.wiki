@@ -1,3 +1,5 @@
+===Preserving snapshots===
+
 ===="I just installed Amber, but it is only snapshotting links in new posts.”====	
 In order to add links from old posts to the queue of links to check and snapshot, you must prompt Amber to scan all pre-existing content on your site. 
 
@@ -11,5 +13,16 @@ Keep in mind that if your website has a lot of content, this list can be larger 
 ==== "Does preserving third-party content leave my WordPress installation vulnerable to XSS attacks?" ====
 No. The Amber module for Drupal serves all cached content to visitors through a sandboxed iframe. This prevents a cross-site scripting (XSS) attack directly targeting an Amber user from using the system to gain control of the server.
 
-===="How do I prevent a blog or website running Amber from preserving content I host?”====	
+===Security and fair use===
+==== "Does preserving third-party content leave my Drupal installation vulnerable to XSS attacks?" ====
+No. The Amber module for Drupal serves all snapshots to visitors through a sandboxed iframe. This prevents a cross-site scripting (XSS) attack directly targeting an Amber user from using the system to gain control of the server.
+
+==== "What are some legal issues I should be aware of when using Amber?" ==== 
+Those who copy third-party content should always be aware of copyright issues. This is no different when it comes to using Amber. When you use Amber, you are preserving the copyrighted content of other publishers. Many uses of Amber - linking to and preserving a webpage for purposes of criticism, comment, news reporting, teaching, scholarship, or research -- likely constitute fair use under United States law and thus do not infringe on copyrights. However, users of Amber should be aware that fair use rights vary significantly in different countries around the world. In addition, there are limits to fair use.
+
+For a helpful guide on fair use, please visit the [http://www.dmlp.org/legal-guide/fair-use Digital Media Law Project].
+
+For additional information on intellectual property issues that concern bloggers, please visit the [https://www.eff.org/issues/bloggers/legal/liability/IP Electronic Frontier Foundation].
+
+==== "Can websites opt-out of having their webpages preserved through Amber?" ====
 Amber respects the Robots Exclusion Standard and does not preserve any web page that opts out of web crawling via this protocol. It also uses the user agent "Amber" when preserving web pages, which you can choose to disallow on your website. You can read a full overview at http://amberlink.org/fetcher/.
