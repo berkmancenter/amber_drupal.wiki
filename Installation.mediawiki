@@ -1,7 +1,7 @@
 == Installing Amber ==
 
 === Drupal Module Directory===
-Amber is available in the [https://www.drupal.org/download Drupal module listing]. Scroll down to "Amber" from the module screen on your your admin panel (Admin > Modules) to enable Amber with one click. This is the recommended method to get started with Amber.
+Amber is listed in the [https://www.drupal.org/download Drupal module directory]. Scroll down to "Amber" from the module screen on your your admin panel (Admin > Modules) to enable Amber with one click. This is the recommended method to get started with Amber.
 
 ===Manually===
 We strongly recommend installing Amber directly from within the Drupal module listing. The code in this Github repo, while up-to-date with the code hosted by Drupal, is not packaged for immediate upload into Drupal. Installing Amber via your Drupal module also allows you to upgrade to the most recent releases simply and swiftly.
