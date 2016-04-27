@@ -1,8 +1,12 @@
 == Installing Amber ==
 
-The most recent releases of Amber will be accessible through this page: https://github.com/berkmancenter/robustness_drupal/releases
+=== Drupal Module Directory===
+Amber is available in the [https://www.drupal.org/download Drupal module listing]. Scroll down to "Amber" from the module screen on your your admin panel (Admin > Modules) to enable Amber with one click. This is the recommended method to get started with Amber.
 
-To install Amber, download the source code (either as a .zip file or a tar.gz file) of the most recent release. Unzip (or otherwise decompress) the file. Inside the file "amber_drupal-master" there is another file named "amber." Re-compress the file named "amber". The source code should now be "amber.zip".
+===Manually===
+We strongly recommend installing Amber directly from within the Drupal module listing. The code in this Github repo, while up-to-date with the code hosted by Drupal, is not packaged for immediate upload into Drupal. Installing Amber via your Drupal module also allows you to upgrade to the most recent releases simply and swiftly.
+
+If you would like to manually upload Amber onto your Drupal website, do so from the official listing here: https://www.drupal.org/project/amber. Download the source code (either as a .zip file or a tar.gz file) of the most recent release.
 
 In the Drupal CMS, navigate to the "Modules" tab in the Administrator dashboard and select "Install a new module." Then, under the option "Upload a module or theme archive to install," navigate to and select the "amber.zip" file that you renamed and re-archived. Click "Install."
 
