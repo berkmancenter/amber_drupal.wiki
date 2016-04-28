@@ -10,11 +10,13 @@ In the Drupal CMS, navigate to the "Modules" tab in the Administrator dashboard 
 Then, navigate back to the "Modules" tab, scroll down to "Amber," and select the checkbox next to the module name to make sure that Amber is enabled. The configuration and reports panels should now be accessible for Amber, and the module will be running in the background.
 
 ==== Already have Amber installed? ====
-To upgrade to the most recent release, we recommend following the Drupal documentation for upgrading modules: https://www.drupal.org/node/250790. There are no additional Amber-specifc upgrade steps required.
+To upgrade to the most recent release, we recommend following the Drupal documentation for upgrading modules: https://www.drupal.org/node/250790. There are no additional Amber-specific upgrade steps required.
 
 == Setting up the Amber filter ==
 
-In order to have Amber automatically rewrite links as published on your site, the Amber Filter must be enabled. From the Admin panel, navigate to “Text formats” under “Content Authoring.” Click  'configure' for each filter, and check "Amber Filter" under the "Enabled Filters" list. Save configuration for each filter before continuing.
+Amber uses a Text Format filter to allow the end user to access snapshots. After enabling the module, go to Administration » Configuration » Content Authoring » Text Formats, and configure each of the text formats that might display links. (Typically this will be "Filtered HTML" and "Full HTML"). Ensure that the "Amber Filter" is enabled, and that it is after the "Convert URLs into links" filter.
+
+Additional configuration settings are available at Administration » Content Authoring » Amber. You can view the snapshots preserved by Amber at Administration » Reports » Amber Dashboard.
 
 == Setting up the cron process ==
 
