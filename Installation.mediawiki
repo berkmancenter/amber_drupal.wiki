@@ -29,7 +29,7 @@ After successfully installing Amber, ensure that the Drupal cron process has bee
 
 No file- or site-specific behavior is preset. If you wish to alter any of these settings, see "Features and Options." If you wish to snapshot all previously linked sites, click "Scan all nodes for links to cache" under the "Summary" tap of the "Report" panel.
 
-==== Preserving All Previously Published Links ====
+==== Preserving all previously published links ====
 Amber will not automatically preserve any previously-published links upon install. If you'd like to retroactively preserve such old links, you can do so by going to Reports > Amber Dashboard > "Scan content for links" and then "Preserve all new links". Your Amber Dashboard will eventually populate as Amber runs in the background.
 
 Keep in mind that if your website has a lot of content, this list can be very, very large. Much larger, in fact, than the amount of storage you've dedicated via the Configuration panel. If storage is a priority, you might want to be selective and comb through the Amber Dashboard to delete links that might be already rotted away to save space. You may also want to increase your default storage preferences (Configuration > Amber Settings > Amber Storage) regarding "Maximum file size" and "Maximum disk usage."
