@@ -9,6 +9,8 @@ In the Drupal CMS, navigate to the "Modules" tab in the Administrator dashboard 
 
 Then, navigate back to the "Modules" tab, scroll down to "Amber," and select the checkbox next to the module name to make sure that Amber is enabled. The configuration and reports panels should now be accessible for Amber, and the module will be running in the background.
 
+'''Before Amber will work properly on your Drupal site, you must set up the Amber filter (below).'''
+
 ==== Already have Amber installed? ====
 To upgrade to the most recent release, we recommend following the Drupal documentation for upgrading modules: https://www.drupal.org/node/250790. There are no additional Amber-specific upgrade steps required.
 
