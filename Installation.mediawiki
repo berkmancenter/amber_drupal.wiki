@@ -11,18 +11,20 @@ Then, navigate back to the "Modules" tab, scroll down to "Amber," and select the
 
 '''Before Amber will work properly on your Drupal site, you must set up the Amber filter and cron process. Instructions follow below.'''
 
-==== Already have Amber installed? ====
-To upgrade to the most recent release, we recommend following the Drupal documentation for upgrading modules: https://www.drupal.org/node/250790. There are no additional Amber-specific upgrade steps required.
 
-== Setting up the Amber filter ==
+
+=== Setting up the Amber filter ===
 
 Amber uses a Text Format filter to allow the end user to access snapshots. After enabling the module, go to Administration » Configuration » Content Authoring » Text Formats, and configure each of the text formats that might display links. (Typically this will be "Filtered HTML" and "Full HTML"). Ensure that the "Amber Filter" is enabled, and that it is after the "Convert URLs into links" filter.
 
 Additional configuration settings are available at Administration » Content Authoring » Amber. You can view the snapshots preserved by Amber at Administration » Reports » Amber Dashboard.
 
-== Setting up the cron process ==
+=== Setting up the cron process ===
 
 In order for Amber to effectively test and snapshot links, the Drupal cron process must be set up to automatically run Amber at least once a day. The cron process can be set through the Configuration panel under the "System" header. To configure for Amber, set the "Run cron every" option to some value less than "1 day." We recommend "3 hours." This setting will result in a process that, every three hours, will 1) fetch a list all sites that need to be re-checked 2) combine this list with the existing queue of links to store and 3) visit each link, record its status, and if available, snapshot and store the site content. Drupal’s [https://www.drupal.org/cron community documentation] provides another walk-through of setting up the cron utility.
+
+==== Updating Amber ====
+To upgrade to the most recent release, we recommend following the Drupal documentation for upgrading modules: https://www.drupal.org/node/250790. There are no additional Amber-specific upgrade steps required.
 
 == Uninstalling Amber ==
 
