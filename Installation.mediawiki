@@ -1,6 +1,6 @@
 == Installing Amber ==
 
-=== Drupal Module Directory===
+=== Download ===
 Amber is listed in the [https://www.drupal.org/download Drupal module directory]. We strongly recommend installing Amber directly from within the official Drupal module listing. The code in this Github repo, while up-to-date with the code hosted by Drupal, is not packaged for immediate upload into Drupal. Installing Amber via your Drupal module also allows you to upgrade to the most recent releases simply and swiftly.
 
 To install Amber on your Drupal website, do so from the official listing here: https://www.drupal.org/project/amber. Download the source code (either as a .zip file or a tar.gz file) of the most recent release.
