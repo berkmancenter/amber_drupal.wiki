@@ -23,7 +23,7 @@ Additional configuration settings are available at Administration » Content Aut
 
 In order for Amber to effectively test and snapshot links, the Drupal cron process must be set up to automatically run Amber at least once a day. The cron process can be set through the Configuration panel under the "System" header. To configure for Amber, set the "Run cron every" option to some value less than "1 day." We recommend "3 hours." This setting will result in a process that, every three hours, will 1) fetch a list all sites that need to be re-checked 2) combine this list with the existing queue of links to store and 3) visit each link, record its status, and if available, snapshot and store the site content. Drupal’s [https://www.drupal.org/cron community documentation] provides another walk-through of setting up the cron utility.
 
-==== Updating Amber ====
+== Updating Amber ==
 To upgrade to the most recent release, we recommend following the Drupal documentation for upgrading modules: https://www.drupal.org/node/250790. There are no additional Amber-specific upgrade steps required.
 
 == Uninstalling Amber ==
