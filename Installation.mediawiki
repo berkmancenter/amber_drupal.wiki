@@ -1,15 +1,13 @@
 == Installing Amber ==
 
 === Download ===
-Amber is listed in the [https://www.drupal.org/download Drupal module directory]. We strongly recommend installing Amber directly from within the official Drupal module listing. The code in this Github repo, while up-to-date with the code hosted by Drupal, is not packaged for immediate upload into Drupal. Installing Amber via your Drupal module also allows you to upgrade to the most recent releases simply and swiftly.
+'''To install Amber, you must download the module from the Drupal module directory: https://www.drupal.org/project/amber.''' We exclusively use the official Drupal.org infrastructure for module development, versioning, and issue tracking. The code in this Github repo is not necessarily up-to-date with the code on Drupal.org.
 
-To install Amber on your Drupal website, do so from the official listing here: https://www.drupal.org/project/amber. Download the source code (either as a .zip file or a tar.gz file) of the most recent release.
-
-In the Drupal CMS, navigate to the "Modules" tab in the Administrator dashboard and select "Install a new module." Then, under the option "Upload a module or theme archive to install," navigate to and select the "amber.zip" or "amber.tar.gz" file. Click "Install."
+From the official Drupal.org listing, download the source code (either as a .zip file or a tar.gz file) of the most recent release. In the Drupal CMS, navigate to the "Modules" tab in the Administrator dashboard and select "Install a new module." Then, under the option "Upload a module or theme archive to install," navigate to and select the "amber.zip" or "amber.tar.gz" file. Click "Install."
 
 Then, navigate back to the "Modules" tab, scroll down to "Amber," and select the checkbox next to the module name to make sure that Amber is enabled. The configuration and reports panels should now be accessible for Amber, and the module will be running in the background.
 
-'''Before Amber will work properly on your Drupal site, you must set up the Amber filter and cron process. Instructions follow below.'''
+'''Before Amber will work properly on your Drupal site, you must set up the Amber filter and cron process.''' Instructions for these configurations follow below.
 
 
 
@@ -25,7 +23,7 @@ In order for Amber to effectively test and snapshot links, the Drupal cron proce
 
 == First Use ==
 
-After successfully installing Amber, ensure that the Drupal cron process has been successfully set up (see Installation instructions). The default settings are set so that 1) all newly posted outgoing links will be automatically added to the snapshot queue and 2) snapshots will only be displayed to your visitors if sites are recorded as down.
+After successfully installing Amber, and ensuring that the filter and cron process have been successfully configured, Amber is ready to preserve links. The default settings are set so that 1) all newly posted outgoing links will be automatically added to the snapshot queue and 2) snapshots will only be displayed to your visitors if sites are recorded as down. 
 
 No file- or site-specific behavior is preset. If you wish to alter any of these settings, see "Features and Options." If you wish to snapshot all previously linked sites, click "Scan all nodes for links to cache" under the "Summary" tap of the "Report" panel.
 
