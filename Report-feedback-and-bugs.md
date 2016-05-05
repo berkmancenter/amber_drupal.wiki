@@ -6,4 +6,6 @@ Have a Drupal.org account? Awesome. Create an issue on the Amber project page: h
 We now exclusively use the Drupal.org infrastructure for module development, versioning, and issue tracking, so this is the preferred method.
 
 ### Via web form  
-No Drupal.org account? Report a bug or feedback to our team using this web form: http://feedback.amberlink.org. Include a brief description of the issue you are having. If you use the web form, note that we won’t be able to follow up with you directly. So if that’s important to you, leave contact information in your submission.
+No Drupal.org account? Report a bug or feedback to our team using this web form: http://feedback.amberlink.org. Include a brief description of the issue you are having.
+
+If you use the web form, note that we won’t be able to follow up with you directly. So if that’s important to you, leave contact information in your submission.
